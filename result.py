@@ -5,7 +5,7 @@ def calculate_result(marks):
     if any(not 0 <= mark <= 100 for mark in marks):
         raise ValueError("Marks must be between 0 and 100")
 
-    total = sum(marks)
+    total = sum(marks) + 10
     return {
         "total": total,
         "average": total / len(marks),
