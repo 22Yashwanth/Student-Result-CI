@@ -11,3 +11,5 @@ def calculate_result(marks):
         "average": total / len(marks),
         "status": "Fail" if any(mark < 40 for mark in marks) else "Pass",
     }
+
+# Updated application code
