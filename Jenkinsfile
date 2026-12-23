@@ -17,7 +17,7 @@ pipeline {
                 bat '.venv\\Scripts\\python.exe -m pytest -v --junitxml=results.xml'
             }
             post {
-                always { junit 'results.xml' }
+                always { archiveArtifacts artifacts: 'results.xml', allowEmptyArchive: true }
             }
         }
     }

@@ -14,7 +14,7 @@ python -m venv .venv
 
 ## Jenkins
 
-Use a Windows agent with Git and Python on PATH. Install Git, Pipeline (including Declarative) and JUnit plugins. Create a Pipeline job named Student-Result-CI. Select Pipeline script from SCM, Git, repository https://github.com/22Yashwanth/Student-Result-CI.git, branch */main and script path Jenkinsfile. Save and run Build Now once. The pipeline then checks GitHub every two minutes and builds changed revisions.
+Use a Windows agent with Git and Python on PATH. Install Git and Pipeline (including Declarative). The job archives results.xml with every test run. Create a Pipeline job named Student-Result-CI. Select Pipeline script from SCM, Git, repository https://github.com/22Yashwanth/Student-Result-CI.git, branch */main and script path Jenkinsfile. Save and run Build Now once. The pipeline then checks GitHub every two minutes and builds changed revisions.
 
 ## Reproduce the regression
 
